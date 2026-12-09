@@ -25,7 +25,7 @@ Doguhan Uluca is Director of Software Engineering at Capital One, leading the Co
 * Google Scholar; Google. [Doguhan Uluca Citations](https://scholar.google.com/citations?user=n0u7bI0AAAAJ)
 * Expertly Simple; Uluca, D., et al. [https://expertlysimple.io](https://expertlysimple.io)
 * Angular For Enterprise; Uluca, Doguhan. [https://AngularForEnterprise.com](https://AngularForEnterprise.com).
-* Angular Evergreen; Uluca, D., et al. [https://AngularEvergreen.com](https://AngularEvergreen.com).
+* Angular Evergreen; Uluca, D., et al. [https://angularforenterprise.com/evergreen](https://angularforenterprise.com/evergreen).
 *	The JavaScript Promise; Uluca, Doguhan. [https://TheJavaScriptPromise.com](https://TheJavaScriptPromise.com). 
 *	Tech Talk DC; Uluca, D., et al. [https://TechTalkDC.com](https://TechTalkDC.com).
 
